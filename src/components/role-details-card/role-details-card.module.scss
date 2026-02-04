@@ -1,0 +1,63 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #dfe0e1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid #dfe0e1;
+}
+
+.titleText {
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #141414;
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  gap: 48px;
+  padding: 8px 16px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.itemDescription {
+  max-width: 600px;
+}
+
+.label {
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 21px;
+  color: #141414;
+  margin: 0;
+}
+
+.value {
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #141414;
+  margin: 0;
+}
+
+.valueSubdued {
+  color: #606162;
+}
